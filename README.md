@@ -6,6 +6,9 @@
   <img src="https://i.imgur.com/CnDLcFK.jpg" alt="Volleyball Activities"  width="65%">
 </p>
 
+# Live Demo (Huggging Face)
+https://huggingface.co/spaces/AnasTamer/volleyball-activity-recognition
+
  ##  Implemented Paper
 
 | Paper        | Year | Original Paper | Original Implementation | Key Points                        |
